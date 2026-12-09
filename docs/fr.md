@@ -166,5 +166,4 @@ suivent une commande.
   (Apache-2.0).
 - Voir `THIRD_PARTY_NOTICES.md`.
 
-Schlage est une marque d'Allegion ; ce projet est sans lien avec Schlage ni
-Allegion.
+Schlage et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Schlage ni Allegion, et non approuvée par eux.

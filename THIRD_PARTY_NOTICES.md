@@ -45,3 +45,5 @@ needs). None of the original code is copied as is.
   e-mail in lower case at sign-in, and the handling of a refused sign-in
   (stop and ask the user, never a loop).
 - Licence: Apache License 2.0.
+
+Schlage and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Schlage or Allegion.

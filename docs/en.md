@@ -154,5 +154,4 @@ the whole account, plus a few reads during the 45 seconds after a command.
   (Apache-2.0).
 - See `THIRD_PARTY_NOTICES.md`.
 
-Schlage is a trademark of Allegion; this project is not affiliated with
-Schlage or Allegion.
+Schlage and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Schlage or Allegion.

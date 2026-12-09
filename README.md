@@ -109,5 +109,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); the ported logic is Apache-2.0 too (see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Schlage is a trademark of
-Allegion; this project is not affiliated with Schlage or Allegion.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Schlage and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Schlage or Allegion.

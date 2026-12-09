@@ -191,3 +191,4 @@ up to date at the end of every milestone.
 - **The app's Cognito client secret and API key** are in `src/constants.js`,
   as in pyschlage: public constants of the Schlage Home app, not secrets of
   the user.
+- Logo (2026-12-09): official, header of schlage.com (schlage-logo-noTag.svg); terms of purchase and policies have no logo or brand clause; owner NOT readable (footer only shows an Allegion logo linking to allegion.com, no legal text names the holder), so "their respective owner", Allegion kept in the non-affiliation sentence.
